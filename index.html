@@ -53,19 +53,72 @@ h1{font-weight:720;font-size:clamp(44px,6.2vw,80px);line-height:1;letter-spacing
 .stats{display:flex;gap:34px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line);color:var(--ink-2);font-size:14.5px}
 .stats b{display:block;font-size:28px;font-weight:700;letter-spacing:-.03em;color:var(--ink);line-height:1.1}
 
-.phone{justify-self:center;width:min(340px,100%);aspect-ratio:9/16.4;border-radius:54px;padding:12px;background:#0d1016;box-shadow:0 50px 90px -40px rgba(13,16,22,.55),0 0 0 1px rgba(13,16,22,.06);position:relative}
-.screen{position:relative;height:100%;border-radius:43px;overflow:hidden;background:linear-gradient(165deg,#dfe8ff 0%,#eef1f8 45%,#f6efe9 100%);padding:70px 18px 20px}
-.screen::before{content:"";position:absolute;top:12px;left:50%;width:96px;height:28px;margin-left:-48px;background:#0d1016;border-radius:20px}
-.screen .time{position:absolute;top:15px;left:30px;font-size:14px;font-weight:650}
-.grid-home{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 14px;padding:0 6px}
-.hi{display:flex;flex-direction:column;align-items:center;gap:6px;animation:pop .7s var(--ease) backwards}
-.hi small{font-size:11.5px;color:#2b303a;font-weight:500;text-align:center;line-height:1.15;max-width:84px}
-.hi .ico{width:100%;max-width:76px}
+.devices{justify-self:center;display:flex;align-items:flex-end;gap:34px}
+.dev{margin:0}
+.dev figcaption{text-align:center;margin-top:18px;font-size:13.5px;color:var(--ink-3);font-weight:500}
+.dev figcaption b{color:var(--ink);font-weight:650}
+
+/* iPhone 17 Pro */
+.iphone{position:relative;width:258px;padding:3px;border-radius:53px;background:linear-gradient(145deg,#9b9ea3 0%,#e4e6e9 18%,#8d9095 42%,#c9cbce 70%,#7f8287 100%);box-shadow:0 44px 80px -38px rgba(13,16,22,.6)}
+.iphone .bz{padding:8px;border-radius:50px;background:#050506}
+.iphone .scr{position:relative;height:512px;border-radius:42px;overflow:hidden;color:#fff;
+  background:radial-gradient(90% 60% at 20% 15%,#5b6dff 0%,transparent 60%),radial-gradient(80% 60% at 85% 80%,#c25bd6 0%,transparent 60%),linear-gradient(180deg,#1b2a7a,#4a2f8f 55%,#2a1d5c)}
+.iphone .k{position:absolute;width:3px;background:linear-gradient(90deg,#7c7f84,#c7c9cc);border-radius:2px}
+.iphone .k.l{left:-2px}.iphone .k.r{right:-2px}
+.k.act{top:92px;height:22px}.k.vu{top:130px;height:42px}.k.vd{top:182px;height:42px}.k.pw{top:150px;height:66px}.k.cc{top:300px;height:44px}
+.ios .sb{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 20px 0 30px;font-size:13px;font-weight:600}
+.ios .sb .ind{gap:3px;transform:scale(.9);transform-origin:right center}
+.ios .island{position:absolute;top:10px;left:50%;width:68px;height:21px;margin-left:-34px;background:#000;border-radius:12px}
+.ind{display:flex;align-items:center;gap:4px}
+.ind svg{display:block}
+.batt{width:21px;height:10px;border:1px solid currentColor;border-radius:3px;padding:1px;opacity:.95;position:relative}
+.batt::after{content:"";position:absolute;right:-3px;top:3px;width:1.5px;height:3px;background:currentColor;border-radius:0 1px 1px 0}
+.batt i{display:block;height:100%;width:80%;background:currentColor;border-radius:1.5px}
+.ios .widgets{position:absolute;top:54px;left:14px;right:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ios .w{aspect-ratio:1;border-radius:22px;background:rgba(255,255,255,.16);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25)}
+.ios .cal{background:#fff;color:#111;padding:12px 13px}
+.ios .cal small{display:block;font-size:9.5px;font-weight:700;color:#ff3b30;letter-spacing:.02em}
+.ios .cal b{display:block;font-size:42px;font-weight:400;line-height:1;margin-top:2px;letter-spacing:-.03em}
+.ios .cal span{display:block;font-size:8.5px;line-height:1.25;color:#8a8a8e;margin-top:6px}
+.ios .clock{position:relative;display:grid;place-items:center}
+.ios .face{position:relative;width:78%;aspect-ratio:1;border-radius:50%;background:#fff}
+.ios .face i{position:absolute;left:50%;bottom:50%;transform-origin:50% 100%;background:#111;border-radius:2px}
+.ios .face .h{width:3px;height:24%;margin-left:-1.5px;transform:rotate(290deg)}
+.ios .face .m{width:2px;height:36%;margin-left:-1px;transform:rotate(246deg)}
+.ios .face .s{width:1px;height:40%;margin-left:-.5px;background:#ff9500;transform:rotate(60deg)}
+.ios .face::after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#ff9500}
+.ios .face b{position:absolute;inset:0}
+.ios .face b::before,.ios .face b::after{content:"";position:absolute;left:50%;width:1.5px;height:5px;margin-left:-.75px;background:#111}
+.ios .face b::before{top:4px}.ios .face b::after{bottom:4px}
+.ios .apps{position:absolute;top:176px;left:12px;right:12px;display:grid;grid-template-columns:repeat(4,1fr);row-gap:14px}
+.ios .ap,.and .ap{display:flex;flex-direction:column;align-items:center;gap:4px;animation:pop .7s var(--ease) backwards}
+.ios .ap .ico{width:48px;border-radius:11px;box-shadow:none}
+.ios .ap small{font-size:9px;color:#fff;font-weight:500;text-align:center;max-width:56px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.ios .search{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;padding:6px 12px;border-radius:14px;background:rgba(255,255,255,.18);backdrop-filter:blur(12px);font-size:10.5px;font-weight:600}
+.ios .hb,.and .hb{position:absolute;bottom:8px;left:50%;width:92px;height:4px;margin-left:-46px;border-radius:3px;background:#fff}
+
+/* Pixel 10 */
+.pixel{position:relative;width:250px;padding:3px;border-radius:46px;background:linear-gradient(90deg,#b9bdb8,#e9ebe7 20%,#c4c8c3 50%,#eef0ec 80%,#adb1ac);box-shadow:0 44px 80px -38px rgba(13,16,22,.55)}
+.pixel .bz{padding:7px;border-radius:43px;background:#0b0c0d}
+.pixel .scr{position:relative;height:504px;border-radius:36px;overflow:hidden;color:#1d2a22;
+  background:radial-gradient(120% 70% at 10% 0%,#cfe9d6 0%,transparent 60%),radial-gradient(100% 70% at 100% 100%,#f1e3c8 0%,transparent 60%),#e7efe6}
+.pixel .k{position:absolute;right:-2px;width:3px;background:linear-gradient(90deg,#c9ccc8,#9ea29d);border-radius:2px}
+.pixel .k.pw{top:118px;height:40px}.pixel .k.vol{top:176px;height:70px}
+.and .sb{position:absolute;top:0;left:0;right:0;height:34px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:12px;font-weight:500}
+.and .hole{position:absolute;top:10px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:#0b0c0d}
+.and .glance{position:absolute;top:48px;left:20px;font-size:15px;font-weight:450;letter-spacing:-.01em}
+.and .mclock{position:absolute;top:88px;left:0;right:0;text-align:center;font-weight:700;font-size:86px;line-height:.86;letter-spacing:-.04em}
+.and .mclock span{display:block}
+.and .mclock span:first-child{color:#2f6a4f}
+.and .mclock span:last-child{color:#a7c7b3}
+.and .apps{position:absolute;bottom:84px;left:14px;right:14px;display:grid;grid-template-columns:repeat(4,1fr);row-gap:12px}
+.and .ap .ico{width:42px;border-radius:50%;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.and .ap small{font-size:8.8px;color:#1d2a22;text-align:center;max-width:58px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.and .gbar{position:absolute;bottom:30px;left:14px;right:14px;height:40px;border-radius:20px;background:rgba(255,255,255,.82);display:flex;align-items:center;gap:10px;padding:0 14px;color:#3f5b4b}
+.and .gbar .sp{flex:1}
+.and .hb{background:#1d2a22;width:84px;margin-left:-42px;height:3.5px}
 @keyframes pop{from{opacity:0;transform:scale(.6)}}
-.hi:nth-child(1){animation-delay:.10s}.hi:nth-child(2){animation-delay:.14s}.hi:nth-child(3){animation-delay:.18s}.hi:nth-child(4){animation-delay:.22s}
-.hi:nth-child(5){animation-delay:.26s}.hi:nth-child(6){animation-delay:.30s}.hi:nth-child(7){animation-delay:.34s}.hi:nth-child(8){animation-delay:.38s}
-.hi:nth-child(9){animation-delay:.42s}.hi:nth-child(10){animation-delay:.46s}.hi:nth-child(11){animation-delay:.50s}
-.dockbar{position:absolute;left:14px;right:14px;bottom:14px;height:78px;border-radius:30px;background:rgba(255,255,255,.5);backdrop-filter:blur(10px)}
+.ap:nth-child(1){animation-delay:.12s}.ap:nth-child(2){animation-delay:.17s}.ap:nth-child(3){animation-delay:.22s}.ap:nth-child(4){animation-delay:.27s}.ap:nth-child(5){animation-delay:.32s}.ap:nth-child(6){animation-delay:.37s}
 
 .ico{display:block;aspect-ratio:1;border-radius:23%;overflow:hidden;background:#fff;box-shadow:0 6px 16px -8px rgba(13,16,22,.35),inset 0 0 0 .5px rgba(0,0,0,.08)}
 .ico img{width:100%;height:100%;object-fit:cover}
@@ -143,7 +196,7 @@ footer a:hover{color:var(--ink)}
 @media (max-width:1020px){
   .pgrid{grid-template-columns:repeat(2,1fr)}
   .hero .wrap{grid-template-columns:1fr}
-  .phone{width:min(330px,100%)}
+  .devices{margin-top:8px}
 }
 @media (max-width:760px){
   .nav ul,.nav .cta{display:none}
@@ -155,6 +208,7 @@ footer a:hover{color:var(--ink)}
   .droid:last-child:nth-child(odd) ul{grid-template-columns:1fr}
   .head{flex-direction:column;align-items:flex-start;gap:10px}
   .stats{gap:24px}
+  .devices{zoom:.64;gap:20px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -193,11 +247,37 @@ footer a:hover{color:var(--ink)}
         <a class="btn" href="#projects">Projects</a>
       </div>
     </div>
-    <div class="phone rv" aria-hidden="true">
-      <div class="screen">
-        <span class="time">9:41</span>
-        <div class="grid-home"><span class="hi"><span class="ico"><img src="apps/nailart.png" alt=""></span><small>AI Nail Art</small></span><span class="hi"><span class="ico"><img src="apps/zerogpt.png" alt=""></span><small>ZeroGPT</small></span><span class="hi"><span class="ico"><img src="apps/hwhelper.png" alt=""></span><small>HW Helper</small></span><span class="hi"><span class="ico"><img src="apps/maxxing.png" alt=""></span><small>Maxxing</small></span><span class="hi"><span class="ico"><img src="apps/freeup.png" alt=""></span><small>FreeUp</small></span><span class="hi"><span class="ico"><img src="apps/revoice.png" alt=""></span><small>Read Aloud</small></span><span class="hi"><span class="ico"><img src="apps/aidetector_android.png" alt=""></span><small>AI Detector App</small></span><span class="hi"><span class="ico"><img src="apps/aimusic_android.png" alt=""></span><small>AI Music App</small></span><span class="hi"><span class="ico"><img src="apps/newvpn_android.png" alt=""></span><small>VPN Pro</small></span><span class="hi"><span class="ico"><img src="apps/aihome_android.png" alt=""></span><small>AI Home Design App</small></span><span class="hi"><span class="ico"><img src="apps/roomplanner_android.png" alt=""></span><small>Room Planner</small></span></div>
-      </div>
+    <div class="devices rv" aria-hidden="true">
+      <figure class="dev">
+        <div class="iphone"><i class="k l act"></i><i class="k l vu"></i><i class="k l vd"></i><i class="k r pw"></i><i class="k r cc"></i>
+          <div class="bz"><div class="scr ios">
+            <div class="sb"><span>9:41</span><span class="ind"><svg width="16" height="10" viewBox="0 0 16 10" fill="currentColor"><rect x="0" y="7" width="3" height="3" rx=".7"/><rect x="4.3" y="5" width="3" height="5" rx=".7"/><rect x="8.6" y="2.6" width="3" height="7.4" rx=".7"/><rect x="12.9" y="0" width="3" height="10" rx=".7"/></svg><svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><path d="M7 9.6 4.9 7.4a3 3 0 0 1 4.2 0L7 9.6Zm-3.6-3.7L2 4.5a7 7 0 0 1 10 0l-1.4 1.4a5 5 0 0 0-7.2 0ZM.5 3 0 2.5l-.1-.1a9.9 9.9 0 0 1 14.2 0L13.5 3A9.2 9.2 0 0 0 .5 3Z"/></svg><span class="batt"><i></i></span></span></div>
+            <span class="island"></span>
+            <div class="widgets">
+              <div class="w cal"><small class="dow">THURSDAY</small><b class="dnum">3</b><span>No more events today</span></div>
+              <div class="w clock"><div class="face"><b></b><i class="h"></i><i class="m"></i><i class="s"></i></div></div>
+            </div>
+            <div class="apps"><span class="ap"><span class="ico"><img src="apps/nailart.png" alt=""></span><small>AI Nail Art</small></span><span class="ap"><span class="ico"><img src="apps/zerogpt.png" alt=""></span><small>ZeroGPT</small></span><span class="ap"><span class="ico"><img src="apps/hwhelper.png" alt=""></span><small>HW Helper</small></span><span class="ap"><span class="ico"><img src="apps/maxxing.png" alt=""></span><small>Maxxing</small></span><span class="ap"><span class="ico"><img src="apps/freeup.png" alt=""></span><small>FreeUp</small></span><span class="ap"><span class="ico"><img src="apps/revoice.png" alt=""></span><small>Revoice</small></span></div>
+            <div class="search"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5.5" cy="5.5" r="4.2"/><path d="m8.7 8.7 3.3 3.3"/></svg>Search</div>
+            <span class="hb"></span>
+          </div></div>
+        </div>
+        <figcaption><b>iOS</b> · App Store</figcaption>
+      </figure>
+      <figure class="dev and">
+        <div class="pixel"><i class="k pw"></i><i class="k vol"></i>
+          <div class="bz"><div class="scr and">
+            <div class="sb"><span>9:41</span><span class="ind"><svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><path d="M7 9.6 4.9 7.4a3 3 0 0 1 4.2 0L7 9.6Zm-3.6-3.7L2 4.5a7 7 0 0 1 10 0l-1.4 1.4a5 5 0 0 0-7.2 0ZM.5 3 0 2.5l-.1-.1a9.9 9.9 0 0 1 14.2 0L13.5 3A9.2 9.2 0 0 0 .5 3Z"/></svg><svg width="11" height="11" viewBox="0 0 11 11" fill="currentColor"><path d="M11 0v11H0Z"/></svg><svg width="7" height="12" viewBox="0 0 7 12" fill="currentColor"><rect x="2" y="0" width="3" height="1.4" rx=".5"/><rect x="0" y="1.2" width="7" height="10.8" rx="1.4"/></svg></span></div>
+            <span class="hole"></span>
+            <div class="glance today">Thu, Dec 3</div>
+            <div class="mclock"><span>09</span><span>41</span></div>
+            <div class="apps"><span class="ap"><span class="ico"><img src="apps/aidetector_android.png" alt=""></span><small>AI Detector</small></span><span class="ap"><span class="ico"><img src="apps/aimusic_android.png" alt=""></span><small>AI Music</small></span><span class="ap"><span class="ico"><img src="apps/newvpn_android.png" alt=""></span><small>VPN Pro</small></span><span class="ap"><span class="ico"><img src="apps/aihome_android.png" alt=""></span><small>AI Home</small></span><span class="ap"><span class="ico"><img src="apps/roomplanner_android.png" alt=""></span><small>Room Planner</small></span></div>
+            <div class="gbar"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5.5" cy="5.5" r="4.2"/><path d="m8.7 8.7 3.3 3.3"/></svg><span class="sp"></span><svg width="10" height="14" viewBox="0 0 10 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="1" width="4" height="8" rx="2"/><path d="M1 7a4 4 0 0 0 8 0M5 11v2"/></svg><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="2.6"/><path d="M1 5V3a2 2 0 0 1 2-2h2M9 1h2a2 2 0 0 1 2 2v2M13 9v2a2 2 0 0 1-2 2H9M5 13H3a2 2 0 0 1-2-2V9"/></svg></div>
+            <span class="hb"></span>
+          </div></div>
+        </div>
+        <figcaption><b>Android</b> · Google Play</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -495,6 +575,12 @@ footer a:hover{color:var(--ink)}
 
 <script>
 (() => {
+  const now = new Date();
+  const t = document.querySelector('.and .today');
+  if (t) t.textContent = now.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  const dow = document.querySelector('.ios .dow'), dn = document.querySelector('.ios .dnum');
+  if (dow) dow.textContent = now.toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase();
+  if (dn) dn.textContent = now.getDate();
   const nav = document.querySelector('.nav');
   const onScroll = () => nav.classList.toggle('scrolled', scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
