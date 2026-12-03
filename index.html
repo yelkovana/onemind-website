@@ -152,27 +152,15 @@ h2{font-weight:720;font-size:clamp(34px,4.4vw,56px);line-height:1.04;letter-spac
 
 /* android */
 .android{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.dgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.droid{border:1px solid var(--line);border-radius:24px;padding:26px 26px 24px;background:var(--bg);transition:border-color .3s,background .3s}
-.droid:hover{border-color:#c9ccd3;background:#fff}
-.droid .dtop{display:flex;gap:16px;align-items:center}
-.droid .ico{width:60px;flex:none}
-.droid h3{font-size:19px;font-weight:650;letter-spacing:-.02em;line-height:1.2}
-.droid .plat{font-size:13.5px;color:var(--ink-3);margin-top:2px}
-.droid .go{margin-left:auto;align-self:flex-start;font-size:18px;color:var(--ink-3);transition:color .2s,transform .3s var(--ease)}
-.droid:hover .go{color:var(--blue);transform:translate(2px,-2px)}
-.droid ul{list-style:none;margin-top:18px;display:grid;gap:8px}
-.droid li{position:relative;padding-left:18px;color:var(--ink-2);font-size:15.5px}
-.droid:last-child:nth-child(odd){grid-column:1/-1}
-.droid:last-child:nth-child(odd) ul{grid-template-columns:1fr 1fr;column-gap:32px}
-.droid li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--blue);opacity:.75}
-
 /* about */
-.about .lead{font-size:clamp(19px,1.8vw,23px);color:var(--ink-2);max-width:44ch;margin-top:22px}
-.mv{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:52px}
-.mv article{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px 30px 32px}
-.mv small{display:block;font-size:13.5px;font-weight:650;color:var(--blue);margin-bottom:14px}
-.mv p{color:var(--ink-2);font-size:16.5px}
+.ab{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.ab h2{max-width:14ch}
+.ab p{font-size:clamp(17px,1.5vw,19.5px);color:var(--ink-2);max-width:42ch}
+.ab p+p{margin-top:14px}
+.do{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:clamp(56px,8vh,88px)}
+.do div{border-top:1px solid var(--ink);padding-top:16px}
+.do dt{font-weight:650;font-size:15px;letter-spacing:-.01em}
+.do dd{color:var(--ink-2);font-size:15px;margin-top:6px;max-width:26ch}
 
 /* contact */
 .contact .box{background:var(--ink);color:#eef0f4;border-radius:32px;padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
@@ -207,8 +195,8 @@ footer a:hover{color:var(--ink)}
   .nav.open .sheet{display:grid}
   .sheet{position:absolute;top:64px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px var(--pad) 22px}
   .sheet a{padding:12px 0;font-size:20px;font-weight:600;letter-spacing:-.02em;border-bottom:1px solid var(--line)}
-  .pgrid,.dgrid,.mv,.contact .box{grid-template-columns:1fr}
-  .droid:last-child:nth-child(odd) ul{grid-template-columns:1fr}
+  .pgrid,.ab,.contact .box{grid-template-columns:1fr}
+  .do{grid-template-columns:1fr 1fr}
   .head{flex-direction:column;align-items:flex-start;gap:10px}
   .stats{gap:24px}
   .devices{zoom:.64;gap:20px}
@@ -260,7 +248,7 @@ footer a:hover{color:var(--ink)}
               <div class="w cal"><small class="dow">THURSDAY</small><b class="dnum">3</b><span>No more events today</span></div>
               <div class="w clock"><div class="face"><b></b><i class="h"></i><i class="m"></i><i class="s"></i></div></div>
             </div>
-            <div class="apps"><a class="ap" href="https://apps.apple.com/us/app/ai-nail-art-design-try-on/id6759449751" target="_blank" rel="noopener" aria-label="AI Nail Art"><span class="ico"><img src="apps/nailart.png" alt=""></span><small>AI Nail Art</small></a><a class="ap" href="https://apps.apple.com/us/app/zerogpt-ai-detector-humanizer/id6761782628" target="_blank" rel="noopener" aria-label="ZeroGPT"><span class="ico"><img src="apps/zerogpt.png" alt=""></span><small>ZeroGPT</small></a><a class="ap" href="https://apps.apple.com/us/app/hw-helper-ai-homework-solver/id6769057642" target="_blank" rel="noopener" aria-label="HW Helper"><span class="ico"><img src="apps/hwhelper.png" alt=""></span><small>HW Helper</small></a><a class="ap" href="https://apps.apple.com/us/app/maxxing-looksmax-psl-scale/id6765748427" target="_blank" rel="noopener" aria-label="Maxxing"><span class="ico"><img src="apps/maxxing.png" alt=""></span><small>Maxxing</small></a><a class="ap" href="https://apps.apple.com/us/app/freeup-phone-storage-cleaner/id6774998209" target="_blank" rel="noopener" aria-label="FreeUp"><span class="ico"><img src="apps/freeup.png" alt=""></span><small>FreeUp</small></a><a class="ap" href="https://apps.apple.com/us/app/read-aloud-tts-natural-voices/id6781039449" target="_blank" rel="noopener" aria-label="Revoice"><span class="ico"><img src="apps/revoice.png" alt=""></span><small>Revoice</small></a></div>
+            <div class="apps"><a class="ap" href="https://apps.apple.com/us/app/ai-nail-art-design-try-on/id6759449751" target="_blank" rel="noopener" aria-label="AI Nail Art"><span class="ico"><img src="apps/nailart.png" alt=""></span><small>AI Nail Art</small></a><a class="ap" href="https://apps.apple.com/us/app/zerogpt-ai-detector-humanizer/id6761782628" target="_blank" rel="noopener" aria-label="ZeroGPT"><span class="ico"><img src="apps/zerogpt.png" alt=""></span><small>ZeroGPT</small></a><a class="ap" href="https://apps.apple.com/us/app/maxxing-looksmax-psl-scale/id6765748427" target="_blank" rel="noopener" aria-label="Maxxing"><span class="ico"><img src="apps/maxxing.png" alt=""></span><small>Maxxing</small></a><a class="ap" href="https://apps.apple.com/us/app/freeup-phone-storage-cleaner/id6774998209" target="_blank" rel="noopener" aria-label="FreeUp"><span class="ico"><img src="apps/freeup.png" alt=""></span><small>FreeUp</small></a><a class="ap" href="https://apps.apple.com/us/app/read-aloud-tts-natural-voices/id6781039449" target="_blank" rel="noopener" aria-label="Revoice"><span class="ico"><img src="apps/revoice.png" alt=""></span><small>Revoice</small></a></div>
             <div class="search"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="5.5" cy="5.5" r="4.2"/><path d="m8.7 8.7 3.3 3.3"/></svg>Search</div>
             <span class="hb"></span>
           </div></div>
@@ -307,14 +295,6 @@ footer a:hover{color:var(--ink)}
         </div>
         <span class="go">App Store <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="proj project-card rv" href="https://apps.apple.com/us/app/hw-helper-ai-homework-solver/id6769057642" target="_blank" rel="noopener" data-app-id="6769057642" style="--tint:#f5f3d9">
-        <div class="vis solo"><span class="ico big"><img src="apps/hwhelper.png" alt=""></span></div>
-        <div class="meta">
-          <span class="ico"><img src="apps/hwhelper.png" alt="HW Helper - AI Homework Solver" class="project-app-icon"></span>
-          <div><h3 class="app-name">HW Helper - AI Homework Solver</h3><p>AI homework solver &amp; math help</p></div>
-        </div>
-        <span class="go">App Store <span aria-hidden="true">↗</span></span>
-      </a>
       <a class="proj project-card rv" href="https://apps.apple.com/us/app/maxxing-looksmax-psl-scale/id6765748427" target="_blank" rel="noopener" data-app-id="6765748427" style="--tint:#ecebe8">
         <div class="vis"><img class="shot" src="apps/maxxing_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/maxxing_s1.jpg" alt="" loading="lazy"></div>
         <div class="meta">
@@ -348,41 +328,62 @@ footer a:hover{color:var(--ink)}
     <div class="head">
       <div><div class="kicker">Android Apps</div><h2 class="rv">Also on Google Play.</h2></div>
     </div>
-    <div class="dgrid">
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.ai.detector.and.humanizer.app" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/aidetector_android.png" alt="AI Detector App for Android"></span>
-          <div><h3>AI Detector App</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>AI detection for text, images, audio and video</li><li>Sentence-by-sentence analysis with a written explanation of the result</li><li>Text humanizer that rewrites robotic AI drafts so they read naturally</li><li>Plagiarism checker that shows the matching sources</li></ul>
+    <div class="pgrid">
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.ai.detector.and.humanizer.app" target="_blank" rel="noopener" style="--tint:#e7eefb">
+        <div class="vis"><img class="shot" src="apps/aidetector_android_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/aidetector_android_s1.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/aidetector_android.png" alt="AI Detector App for Android"></span>
+          <div><h3>AI Detector App</h3><p>AI detection, humanizer &amp; plagiarism check</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.musicfy.ai.music.app" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/aimusic_android.png" alt="AI Music App for Android"></span>
-          <div><h3>AI Music App</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>Turns one sentence into a finished song with lyrics, vocals and cover art</li><li>Pop, Rap, R&amp;B, Electronic, Rock, Jazz and more, or describe your own sound</li><li>Male or female vocals, or a purely instrumental track</li><li>Train a custom voice from about a minute of singing</li></ul>
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.musicfy.ai.music.app" target="_blank" rel="noopener" style="--tint:#ece9f6">
+        <div class="vis"><img class="shot" src="apps/aimusic_android_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/aimusic_android_s1.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/aimusic_android.png" alt="AI Music App for Android"></span>
+          <div><h3>AI Music App</h3><p>Full songs with lyrics &amp; vocals from one sentence</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.unlimited.vpn.app" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/newvpn_android.png" alt="VPN Pro: Fast &amp; Secure Proxy for Android"></span>
-          <div><h3>VPN Pro: Fast &amp; Secure Proxy</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>Hide your IP in one tap, no account needed</li><li>WireGuard servers in 6 countries, fastest one picked automatically</li><li>No activity logs: the sites you visit are never recorded</li><li>Free with ads, or Premium with no ads and no time limit</li></ul>
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.unlimited.vpn.app" target="_blank" rel="noopener" style="--tint:#e2ecfd">
+        <div class="vis"><img class="shot" src="apps/newvpn_android_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/newvpn_android_s1.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/newvpn_android.png" alt="VPN Pro: Fast &amp; Secure Proxy for Android"></span>
+          <div><h3>VPN Pro: Fast &amp; Secure Proxy</h3><p>One-tap VPN, no account, no logs</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.ai.home.design.app" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/aihome_android.png" alt="AI Home Design App for Android"></span>
-          <div><h3>AI Home Design App</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>Redesign any room from a single photo, keeping its layout and angle</li><li>100+ styles, from Japandi and Scandi to Industrial and Mid-century</li><li>Nine tools: interior, layout, replace, cleanup, paint, floor, reference style, exterior and garden</li><li>Drag a divider to compare before and after</li></ul>
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.ai.home.design.app" target="_blank" rel="noopener" style="--tint:#f3ece4">
+        <div class="vis"><img class="shot" src="apps/aihome_android_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/aihome_android_s1.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/aihome_android.png" alt="AI Home Design App for Android"></span>
+          <div><h3>AI Home Design App</h3><p>Redesign any room from a single photo</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.room.planner.app" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/roomplanner_android.png" alt="Room Planner: 3D Home Layout for Android"></span>
-          <div><h3>Room Planner: 3D Home Layout</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>Draw a room or turn a photo of a floor plan into a 3D plan you can edit</li><li>Furnish it piece by piece, true to size, or in one tap</li><li>Walk through it, see it at real scale in AR, and measure a room with the camera</li><li>Turn any view into a photo-like render</li></ul>
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.room.planner.app" target="_blank" rel="noopener" style="--tint:#f3ece4">
+        <div class="vis solo"><span class="ico big"><img src="apps/roomplanner_android.png" alt=""></span></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/roomplanner_android.png" alt="Room Planner: 3D Home Layout for Android"></span>
+          <div><h3>Room Planner: 3D Home Layout</h3><p>3D room plans, furniture &amp; AR</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.ai.voice.app" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/voicechanger_android.png" alt="Voice Changer - Text to Speech for Android"></span>
-          <div><h3>Voice Changer - Text to Speech</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>Turn any text into natural speech with 400+ AI voices in 30+ languages</li><li>Record or upload a clip and switch it to a different voice</li><li>Clone a voice from a short sample</li><li>Clean Audio removes background noise, hiss and echo</li></ul>
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.ai.voice.app" target="_blank" rel="noopener" style="--tint:#fde9e2">
+        <div class="vis"><img class="shot" src="apps/voicechanger_android_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/voicechanger_android_s1.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/voicechanger_android.png" alt="Voice Changer - Text to Speech for Android"></span>
+          <div><h3>Voice Changer - Text to Speech</h3><p>Text to speech, voice changer &amp; cloning</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="droid rv" href="https://play.google.com/store/apps/details?id=com.onemind.pocket99" target="_blank" rel="noopener">
-        <div class="dtop"><span class="ico"><img src="apps/pocket99_android.png" alt="Pocket 99 - Retro Games for Android"></span>
-          <div><h3>Pocket 99 - Retro Games</h3><div class="plat">Android &middot; Google Play</div></div><span class="go" aria-hidden="true">↗</span></div>
-        <ul><li>99 original pixel games in one pocket console</li><li>Arcade, action, sports, racing, puzzle, card and board games</li><li>Big D-pad, A/B and L/R buttons, works with Bluetooth controllers</li><li>Fully offline, no account needed</li></ul>
+      <a class="proj rv" href="https://play.google.com/store/apps/details?id=com.onemind.pocket99" target="_blank" rel="noopener" style="--tint:#fbe9dd">
+        <div class="vis"><img class="shot" src="apps/pocket99_android_s0.jpg" alt="" loading="lazy"><img class="shot" src="apps/pocket99_android_s1.jpg" alt="" loading="lazy"></div>
+        <div class="meta">
+          <span class="ico"><img src="apps/pocket99_android.png" alt="Pocket 99 - Retro Games for Android"></span>
+          <div><h3>Pocket 99 - Retro Games</h3><p>99 original retro games, fully offline</p></div>
+        </div>
+        <span class="go">Google Play <span aria-hidden="true">↗</span></span>
       </a>
     </div>
   </div>
@@ -391,12 +392,19 @@ footer a:hover{color:var(--ink)}
 <section class="about" id="about">
   <div class="wrap">
     <div class="kicker">Who We Are</div>
-    <h2 class="rv">We help our customers across the world adapt to change that matters.</h2>
-    <p class="lead rv">Our team is specialized in software development, mobile app development, visual design and digital marketing.</p>
-    <div class="mv">
-      <article class="rv"><small>Mission</small><p>Building most useful and creative solutions to our customers. Our aim is to provide fast and easy ways to improve human life. Our reputation is built on two things: happy customers and our skilled team.</p></article>
-      <article class="rv"><small>Vision</small><p>We're moving to a post-digital era where we need to adapt ourselves to exist in private sector. We invest in continuous innovation, research and development. We aim to stay ahead of the pack, by always keeping an eye for the next level competitive advantages.</p></article>
+    <div class="ab">
+      <h2 class="rv">A small team in İzmir that builds its own apps.</h2>
+      <div class="rv">
+        <p>We design, build and run every app ourselves, from the first screen to the store page and the servers behind it.</p>
+        <p>Our apps are on the App Store and Google Play: AI detection, music, home design, voice, games and more.</p>
+      </div>
     </div>
+    <dl class="do">
+      <div class="rv"><dt>Design</dt><dd>Screens, icons and store pages are drawn in-house.</dd></div>
+      <div class="rv"><dt>Build</dt><dd>Native apps for iPhone and Android.</dd></div>
+      <div class="rv"><dt>AI</dt><dd>Our own servers connect each app to the models it needs.</dd></div>
+      <div class="rv"><dt>Grow</dt><dd>Store listings, languages and ads, run by the same team.</dd></div>
+    </dl>
   </div>
 </section>
 
